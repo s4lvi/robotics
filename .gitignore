@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+*.egg
+
+# Unity
+unity/*/Library/
+unity/*/Temp/
+unity/*/Obj/
+unity/*/Build/
+unity/*/Builds/
+unity/*/Logs/
+unity/*/UserSettings/
+unity/*/*.csproj
+unity/*/*.unityproj
+unity/*/*.sln
+unity/*/*.suo
+unity/*/*.tmp
+unity/*/*.user
+unity/*/*.userprefs
+unity/*/*.pidb
+unity/*/*.booproj
+unity/*/*.svd
+unity/*/*.pdb
+unity/*/*.mdb
+unity/*/*.opendb
+unity/*/*.VC.db
+unity/*/MemoryCaptures/
+unity/**/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Env
+.env
